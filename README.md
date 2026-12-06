@@ -1,55 +1,128 @@
-# Gowtham S
+# 👋 Hi, I'm Gowtham S
 
-👋 Hello, World! Welcome to my GitHub profile. I'm Gowtham S, a passionate individual with a keen interest in Networking and Full-stack Development.
+### AI & Cybersecurity Enthusiast | Network Security | Python Developer
 
-## 📧 Contact
+I'm a technology enthusiast with a B.Tech in Artificial Intelligence and Data Science, passionate about Artificial Intelligence, Cybersecurity, Network Engineering, and intelligent automation.
 
-- ✉️ Email: [Gowthamofficial456@gmail.com](mailto:Gowthamofficial456@gmail.com)
-- 🌐 GitHub: [GowthamS7](https://github.com/GowthamS7)
-- 💼 LinkedIn: [Gowtham S](https://www.linkedin.com/in/gowtham-s468b94228/)
-- 👨‍💻 LeetCode: [GowthamS201](https://leetcode.com/GowthamS201/)
-- 📱 Phone: [+91 8056065887](tel:+918056065887)
+My interests include developing AI-driven solutions, exploring cybersecurity techniques, analyzing network behavior, and building automation tools to solve real-world challenges.
 
+I have hands-on experience in Python development, cybersecurity research, network traffic analysis, security automation, and AI/ML technologies.
 
-## 👨‍💻 Professional Experience
+---
 
-### VR Marketers
+## 🚀 Technical Skills
 
-As a VR marketer intern at VR Marketers, I built front-end websites that are informative, engaging, and user-friendly, promoting VR products and services.
+### 🤖 Artificial Intelligence & Machine Learning
+- Artificial Intelligence and Machine Learning
+- Deep Learning and Neural Networks
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- LangChain and LlamaIndex
+- PyTorch and Scikit-learn
+- Pandas and NumPy
+- AI-powered Automation
 
-### Global Knowledge Technologies
+### 🔐 Cybersecurity & Information Security
+- Vulnerability Assessment and Penetration Testing (VAPT)
+- Web Application Security
+- OWASP Top 10
+- Security Auditing and Vulnerability Analysis
+- OSINT and Digital Reconnaissance
+- Threat Intelligence and Security Monitoring
+- Network Security and Traffic Analysis
+- MITRE ATT&CK Framework
+- Honeypot Analysis
+- Security Automation using Python
 
-Proficient in using AI tools like Knime and Tableau, I earned a second-place ranking for being a top performer. Currently, I apply these tools to projects, leveraging their capabilities effectively.
+**Security Tools:** Nmap, Wireshark, Burp Suite, OWASP ZAP, Snort, Nikto
 
-### Fractal Technologies Pvt Ltd
+### 🌐 Networking & Infrastructure
+- TCP/IP, DNS, DHCP, HTTP/HTTPS
+- Routing and Switching
+- Network Troubleshooting
+- Firewall and Network Security Concepts
+- Linux System Administration
+- Windows Server Administration
+- Active Directory and Group Policy Management
+- Cisco Packet Tracer and GNS3
+- Virtualization and Cloud Infrastructure
 
-At Fractal Technologies, we utilize AWS to streamline operations, setting up instances for efficient database management, ensuring data security, and creating virtual machines for collaborative learning environments.
+### 💻 Development & Programming
+- Python
+- Java
+- JavaScript
+- TypeScript
+- Bash Scripting
+- React.js
+- HTML5 and CSS3
+- Flask and FastAPI
+- REST API Development
+
+### ☁️ Cloud & DevOps
+- Amazon Web Services (AWS)
+- EC2 and Cloud Infrastructure
+- Docker Fundamentals
+- Git and GitHub
+- Linux Administration
+
+### 🗄️ Databases
+- MySQL
+- PostgreSQL
+- MongoDB
+
+---
+
+## 💼 Professional Experience
+
+### R&D Trainee – Telesoft Technologies
+
+Worked on research and development activities involving cybersecurity, network security, Python development, and security automation.
+
+**Key Responsibilities & Technical Contributions:**
+
+- Developed Python automation scripts and internal tools to improve monitoring efficiency, automate repetitive tasks, and support cybersecurity workflows.
+- Built automated Python pipelines for collecting, processing, cleaning, and validating data from multiple sources.
+- Analyzed honeypot data, IPFIX telemetry, and network traffic to investigate suspicious activities, understand attacker behavior, and support security analysis.
+- Researched network security concepts, traffic analysis, and threat detection techniques.
+- Explored Industrial Control System (ICS) and Operational Technology (OT) security protocols, including Modbus, DNP3, and OPC-UA.
+- Studied adversarial techniques and mapped attack behaviors using the MITRE ATT&CK framework.
+- Worked on cybersecurity research involving vulnerability identification, network monitoring, and security analysis.
+- Explored automation and intelligent techniques for security monitoring and analysis.
+- Collaborated on technical research, experimentation, troubleshooting, and documentation.
+
+**Technologies & Tools:** Python, Bash, Linux, Wireshark, Nmap, Networking, IPFIX, Honeypots, OT Protocols, MITRE ATT&CK.
+
+---
 
 ## 🎓 Education
 
-- **B. Tech Artificial Intelligence and Data Science**
-  - Sri Eshwar College Of Engineering, Coimbatore (2022 - 2025)
+**Bachelor of Technology – Artificial Intelligence and Data Science**
 
-## 💼 Skills
+Sri Eshwar College of Engineering, Coimbatore  
+2022 – 2025 | Anna University
 
-### Languages
-[![Java](https://img.shields.io/badge/Java-Intermediate-orange)]()
-[![Python](https://img.shields.io/badge/Python-Intermediate-blue)]()
+---
 
-### Core Concepts
-[![Computer Networking](https://img.shields.io/badge/Computer%20Networking-Intermediate-brightgreen)]()
-[![Windows/Linux Server Management](https://img.shields.io/badge/Server%20Management-Advanced-brightgreen)]()
-[![Domain and Group Policy Management](https://img.shields.io/badge/Policy%20Management-Advanced-brightgreen)]()
-[![Cloud](https://img.shields.io/badge/Cloud-Intermediate-yellow)]()
+## 📊 GitHub Statistics
 
-### Query Language
-[![MySQL](https://img.shields.io/badge/MySQL-Intermediate-yellow)]()
-[![MongoDB](https://img.shields.io/badge/MongoDB-Intermediate-yellow)]()
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GowthamS7&show_icons=true&theme=tokyonight)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GowthamS7&layout=compact&theme=tokyonight)
 
+---
 
-## 🌟 Let's Connect
+## 🔗 Connect With Me
 
-Feel free to connect with me on GitHub, LinkedIn, LeetCode, or drop me an email. I'm always open to interesting conversations and collaborations!
+- 📧 Email: Gowthamofficial456@gmail.com
+- 💻 GitHub: [GowthamS7](https://github.com/GowthamS7)
+- 💼 LinkedIn: [Gowtham S](https://www.linkedin.com/in/gowtham-s-468b94228/)
+- 👨‍💻 LeetCode: [GowthamS201](https://leetcode.com/GowthamS201/)
 
-Thanks for visiting! 🚀
+---
+
+### 🚀 Explore. Build. Secure. Innovate.
+
+Interested in Artificial Intelligence, Cybersecurity, and Networking. Always learning, experimenting, and exploring new technologies to build smarter and more secure digital solutions.
+
+**Thanks for visiting my GitHub profile!**
